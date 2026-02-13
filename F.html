@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PT Tidur Siang</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#ffffff;
+    color:#111;
+    overflow-x:hidden;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    background:#fff;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    z-index:1000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#111;
+    margin-left:25px;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#666;
+}
+
+section{
+    padding:100px 8%;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    background:#111;
+    color:#fff;
+}
+
+.hero h1{
+    font-size:48px;
+    font-weight:700;
+}
+
+.hero p{
+    margin-top:20px;
+    max-width:500px;
+    opacity:.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 25px;
+    border:2px solid #fff;
+    color:#fff;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#fff;
+    color:#111;
+}
+
+.section-title{
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    padding:25px;
+    border:1px solid #ddd;
+    transition:.3s;
+}
+
+.card:hover{
+    background:#111;
+    color:#fff;
+}
+
+footer{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:30px 8%;
+    margin-top:50px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+}
+
+.contact-form button{
+    padding:10px 20px;
+    border:none;
+    background:#111;
+    color:#fff;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form button:hover{
+    background:#444;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PT TIDUR SIANG</div>
+    <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#tim">Struktur</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Mengubah Istirahat Menjadi Produktivitas</h1>
+    <p>Perusahaan inovatif berbasis manajemen energi dan keseimbangan hidup profesional.</p>
+    <a href="#tim" class="btn">Lihat Struktur</a>
+</section>
+
+<section id="tentang">
+    <div class="section-title">Tentang Kami</div>
+    <p>PT Tidur Siang berkomitmen membangun sistem kerja modern dengan fokus pada keseimbangan energi, performa tinggi, dan kepemimpinan visioner.</p>
+</section>
+
+<section id="tim">
+    <div class="section-title">Struktur Perusahaan</div>
+    <div class="cards">
+        <div class="card">
+            <h3>CEO / Petinggi</h3>
+            <p>Rexel</p>
+        </div>
+        <div class="card">
+            <h3>Wakil CEO</h3>
+            <p>Jun</p>
+        </div>
+        <div class="card">
+            <h3>Manager</h3>
+            <p>Paskah</p>
+        </div>
+        <div class="card">
+            <h3>Pendiri</h3>
+            <p>Teo</p>
+        </div>
+        <div class="card">
+            <h3>Investor</h3>
+            <p>Panji</p>
+        </div>
+        <div class="card">
+            <h3>Petinggi</h3>
+            <p>Jors</p>
+        </div>
+    </div>
+</section>
+
+<section id="layanan">
+    <div class="section-title">Layanan</div>
+    <div class="cards">
+        <div class="card">
+            <h3>Konsultasi Produktivitas</h3>
+            <p>Meningkatkan efisiensi kerja dengan strategi istirahat terstruktur.</p>
+        </div>
+        <div class="card">
+            <h3>Manajemen Energi</h3>
+            <p>Sistem pengelolaan energi kerja untuk perusahaan modern.</p>
+        </div>
+        <div class="card">
+            <h3>Workshop & Training</h3>
+            <p>Pelatihan profesional untuk keseimbangan hidup dan kerja.</p>
+        </div>
+    </div>
+</section>
+
+<section id="kontak">
+    <div class="section-title">Hubungi Kami</div>
+    <form class="contact-form" onsubmit="kirimPesan(event)">
+        <input type="text" placeholder="Nama Anda" required>
+        <input type="email" placeholder="Email Anda" required>
+        <textarea rows="5" placeholder="Pesan Anda" required></textarea>
+        <button type="submit">Kirim Pesan</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 PT Tidur Siang. All Rights Reserved.
+</footer>
+
+<script>
+function kirimPesan(e){
+    e.preventDefault();
+    alert("Pesan berhasil dikirim! (Demo Mode)");
+}
+</script>
+
+</body>
+</html>
